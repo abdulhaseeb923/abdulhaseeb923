@@ -54,7 +54,6 @@ HH Enterprize provides CRM consulting, intelligent automation, AI integrations, 
 ## Connect With Me
 
 - [Professional Portfolio](https://portfolio.hhenterprize.com/)
-- [LinkedIn](https://www.linkedin.com/in/abdulhaseeb923/)
 - [GitHub](https://github.com/abdulhaseeb923)
 
 Available for international remote opportunities, CRM consulting, AI automation projects, and technical collaborations.
